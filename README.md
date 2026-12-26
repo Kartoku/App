@@ -6,7 +6,7 @@
 
 *App only available in German.*
 
-### [App für Android laden](https://github.com/Kartoku/Kartoku/releases/latest/download/Kartoku.apk)
+### [App für Android laden](https://github.com/Kartoku/App/releases/latest/download/Kartoku.apk)
 
 <img src="bilder/start.png" width="24%" align="top" alt="Startseite"> <img src="bilder/sammlung.png" width="24%" align="top" alt="Sammlung mit Gesamtwert und Preisdiagramm"> <img src="bilder/sets.png" width="24%" align="top" alt="Set mit Fortschritt und Preisen, hier mit Beispielkarten"> <img src="bilder/markt.png" width="24%" align="top" alt="Markt mit steigenden und fallenden Preisen, hier mit Beispielkarten">
 
