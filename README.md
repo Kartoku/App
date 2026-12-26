@@ -38,7 +38,7 @@ Du brauchst Android 7 oder neuer.
 
 ## Nach der Testzeit
 
-Nach 30 Tagen brauchst du einen Code. Die App zeigt dir dafür eine Gerätenummer. Teile sie mit der Person, von der du die App hast. Deine Sammlung bleibt in jedem Fall erhalten.
+Nach 30 Tagen brauchst du einen Code. Codes gibt es nur persönlich, von der Person, von der du die App hast. Teile ihr dafür die Gerätenummer, die dir die App zeigt. Deine Sammlung bleibt in jedem Fall erhalten.
 
 ## Neue Versionen
 
