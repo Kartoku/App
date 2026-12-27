@@ -52,7 +52,6 @@ Gibt es eine neue Version, lädt die App sie im WLAN von selbst und fragt dich, 
 
 - **Kurzer Rundgang** beim ersten Start, der die wichtigsten Dinge zeigt
 - **Hilfe zum Nachschlagen**, zum Beispiel was „Bitte prüfen“ bedeutet oder wie das Scannen ganzer Stapel geht
-- **Neue Handy-Seite am PC**: live mitsehen, was du scannst
 - **„Das ist neu“** nach jedem Update
 
 ## Datenschutz
