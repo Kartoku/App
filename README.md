@@ -36,9 +36,13 @@ Am besten klappt es mit deutschen und englischen Karten. Japanische und chinesis
 
 Du brauchst Android 7 oder neuer.
 
+## Mit dem PC abgleichen
+
+Kartoku gibt es auch [für den PC](https://github.com/Kartoku/PC). Einmal unter „Mehr“ verbinden, danach gleichen sich Handy und PC im selben WLAN von selbst ab, solange die App offen ist.
+
 ## Nach der Testzeit
 
-Nach 30 Tagen brauchst du einen Code. Codes gibt es nur persönlich, von der Person, von der du die App hast. Teile ihr dafür die Gerätenummer, die dir die App zeigt. Deine Sammlung bleibt in jedem Fall erhalten.
+Nach 30 Tagen brauchst du einen Code. Codes gibt es nur persönlich, von der Person, von der du die App hast. Teile ihr dafür die Gerätenummer, die dir die App zeigt. Jeder Code gilt für ein Gerät: Nutzt du auch das PC-Programm, brauchst du dort einen eigenen. Deine Sammlung bleibt in jedem Fall erhalten.
 
 ## Neue Versionen
 
