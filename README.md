@@ -8,7 +8,7 @@
 
 ### [App für Android laden](https://github.com/Kartoku/App/releases/latest/download/Kartoku.apk)
 
-<img src="bilder/start.png" width="24%" align="top" alt="Startseite"> <img src="bilder/sammlung.png" width="24%" align="top" alt="Sammlung mit Gesamtwert und Preisdiagramm"> <img src="bilder/sets.png" width="24%" align="top" alt="Set mit Fortschritt und Preisen, hier mit Beispielkarten"> <img src="bilder/markt.png" width="24%" align="top" alt="Markt mit steigenden und fallenden Preisen, hier mit Beispielkarten">
+<img src="bilder/scannen.png" width="24%" align="top" alt="Karte vor der Kamera, sofort mit Preis erkannt, hier mit einer Beispielkarte"> <img src="bilder/sammlung.png" width="24%" align="top" alt="Sammlung mit Gesamtwert und Preisdiagramm, hier mit Beispielkarten"> <img src="bilder/sets.png" width="24%" align="top" alt="Set mit Fortschritt und Preisen, hier mit Beispielkarten"> <img src="bilder/markt.png" width="24%" align="top" alt="Markt mit steigenden und fallenden Preisen, hier mit Beispielkarten">
 
 ## Was die App kann
 
