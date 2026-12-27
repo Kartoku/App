@@ -48,6 +48,12 @@ Nach 30 Tagen brauchst du einen Code. Codes gibt es nur persönlich, von der Per
 
 Gibt es eine neue Version, lädt die App sie im WLAN von selbst und fragt dich, ob du sie installieren willst. Ohne WLAN steht unter „Mehr“ der Hinweis „Neue Version da“, dort lädst du sie mit einem Tipp. Beim ersten Mal fragt Android, ob Kartoku Apps installieren darf. Deine Karten bleiben dabei erhalten.
 
+## In Arbeit
+
+- **Kurzer Rundgang** beim ersten Start, der die wichtigsten Dinge zeigt
+- **Hilfe zum Nachschlagen**, zum Beispiel was „Bitte prüfen“ bedeutet oder wie das Scannen ganzer Stapel geht
+- **„Das ist neu“** nach jedem Update
+
 ## Datenschutz
 
 Deine Karten und Fotos bleiben auf deinem Handy. Es gibt kein Konto und keine Werbung. Ins Internet gehen Suchanfragen nach Karten, Bildern und Preisen, das Einrichten des Scanners und die Nachfrage nach einer neuen Version. Dabei sehen die jeweiligen Anbieter (GitHub, TCGdex, pokemontcg.io, Cardmarket) wie bei jeder Internetseite deine IP-Adresse.
